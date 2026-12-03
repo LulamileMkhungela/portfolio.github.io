@@ -44,5 +44,17 @@ const projects = [
     category: "Brand", tags: ["Enterprise", "Mobile App", "Design Systems"], modal: "project",
     url: "./portfolio/toyota-mobility-brand.html?embedded=1", icon: "./public/icons/project-folder.png",
     position: { left: "30%", top: "47%" }, colors: ["#00708d", "#eb0a1e"], ariaLabel: "Open Toyota Mobility Brand"
+  },
+  {
+    id: "lulafind", number: "LF", title: "LulaFind", subtitle: "Android APK",
+    category: "Product", tags: ["Android APK", "Mobile App"], modal: "project", external: true,
+    url: "https://drive.google.com/file/d/1aMZrI_pVEF5nQMmvbquNJGIeG2kXNFWT/view?usp=sharing", icon: "./public/icons/project-folder.png",
+    position: { left: "49%", top: "22%" }, colors: ["#1a73e8", "#7ee0a0"], ariaLabel: "Download the LulaFind Android APK"
+  },
+  {
+    id: "onescreen-business", number: "OS", title: "OneScreen Business", subtitle: "Android APK",
+    category: "Product", tags: ["Android APK", "Mobile App"], modal: "project", external: true,
+    url: "https://github.com/LulamileMkhungela/One-Screen-Business/releases/tag/v2.1.0-apk", icon: "./public/icons/project-folder.png",
+    position: { left: "46%", top: "70%" }, colors: ["#2f6b3a", "#a8c1ac"], ariaLabel: "Open the OneScreen Business Android release"
   }
 ];
